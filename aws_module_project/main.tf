@@ -11,7 +11,7 @@ module "dev-app" {
 module "prd-app" {
     source = "./my_app_infra_module"
     my_env = "prd"
-    instance_type = "t2.medium"
+    instance_type = "t4g.medium"
     ami = "ami-0e9085e60087ce171" 
 }
 
@@ -19,7 +19,7 @@ module "prd-app" {
 module "stg-app" {
     source = "./my_app_infra_module"
     my_env = "stg"
-    instance_type = "t2.small"
+    instance_type = "t4g.small"
     ami = "ami-0e9085e60087ce171" 
   
 }
